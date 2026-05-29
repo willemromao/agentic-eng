@@ -280,6 +280,11 @@ Durante o curso, serão utilizadas as seguintes tecnologias e frameworks:
 - Skills
 - Memory
 
+*Material de apoio*
+
+- 🖼️ [Slide](https://canva.link/650uhj0h1pl6xcj)
+- 🔗 [Implementações](/modulos/modulo-3/3.4-deepagents/deepagents.ipynb)
+
 #### 3.5 Projeto
 - Implementação de Tools, integração de bancos vetoriais e orquestração de memória
 
