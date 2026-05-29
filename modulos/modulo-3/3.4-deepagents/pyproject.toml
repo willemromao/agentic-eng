@@ -1,0 +1,13 @@
+[project]
+name = "3-4-deepagents"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+    "deepagents",
+    "langchain",
+    "langgraph",
+    "langchain-openai",
+    "dotenv"
+]
