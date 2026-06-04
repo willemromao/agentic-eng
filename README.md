@@ -343,7 +343,7 @@ Durante o curso, serão utilizadas as seguintes tecnologias e frameworks:
     <td valign="top">
       <p>
         Estudante do Bacharelado em Tecnologia da Informação pela Universidade Federal do Rio Grande do Norte (UFRN).
-        Trabalha com IA Generativa, MLOps e Aprendizado de Máquina. Foi estagiário no Senac RN, trabalhando nas mesmas frentes.
+        Trabalha com Engenharia de Software e Multi-Agent Systems. Foi estagiário no Senac RN, trabalhando nas mesmas frentes.
         Participou do projeto de pesquisa "IApps: desenvolvimento e entrega de aplicativos inteligentes no contexto de áreas emergentes",
         onde publicou diversos artigos nacionais e um artigo internacional, que já conta com quase 200 visualizações e 2 citações.
         Também foi pesquisador no InovAI Lab, no plano de trabalho "Aprendizagem Profunda Aplicada à Predição de Risco de Mortalidade em
