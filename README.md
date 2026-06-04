@@ -314,6 +314,11 @@ Durante o curso, serão utilizadas as seguintes tecnologias e frameworks:
 - *Huyen, Cap. 3–4*
 - *Albada, Cap. 9 e 11 (p. 260-268)*
 
+*Material de apoio*
+- 🖼️ [Slide](https://canva.link/ne49zqklp4cjuq0)
+- 🔗 [Avaliação com LangSmith](/modulos/modulo-4/4.1-avaliacao/experimentos-langsmith.ipynb)
+- 🔗 [Prompt Engineering com LangSmith](/modulos/modulo-4/4.1-avaliacao/prompt-hub-langsmith.ipynb)
+
 #### 4.2 Deployment
 - LangSmith Cloud
 - FastAPI, Postgres e Docker
