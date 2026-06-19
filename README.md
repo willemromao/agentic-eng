@@ -323,6 +323,11 @@ Durante o curso, serão utilizadas as seguintes tecnologias e frameworks:
 - LangSmith Cloud
 - FastAPI, Postgres e Docker
 
+*Material de apoio*
+- 🖼️ [Slide](https://canva.link/46fiis4nn93qkck)
+- 🔗 [Deploy com Docker, FastAPI e Postgres](/modulos/modulo-4/4.2-deployment/fastapi-agent)
+- 🔗 [Deploy com LangSmith Cloud](https://docs.langchain.com/langsmith/deploy-to-cloud#langsmith-ui-2)
+
 #### 4.3 Observabilidade
 - Tracing
 - Runs

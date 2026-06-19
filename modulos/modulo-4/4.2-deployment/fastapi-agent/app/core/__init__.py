@@ -1,0 +1,2 @@
+"""Configuração central da aplicação."""
+
