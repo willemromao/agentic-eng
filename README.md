@@ -327,6 +327,7 @@ Durante o curso, serão utilizadas as seguintes tecnologias e frameworks:
 - 🖼️ [Slide](https://canva.link/46fiis4nn93qkck)
 - 🔗 [Deploy com Docker, FastAPI e Postgres](/modulos/modulo-4/4.2-deployment/fastapi-agent)
 - 🔗 [Deploy com LangSmith Cloud](https://docs.langchain.com/langsmith/deploy-to-cloud#langsmith-ui-2)
+- 🔗 [Como a OpenAI usa o Postgres no ChatGPT](https://openai.com/pt-BR/index/scaling-postgresql/)
 
 #### 4.3 Observabilidade
 - Tracing
