@@ -337,6 +337,7 @@ Durante o curso, serão utilizadas as seguintes tecnologias e frameworks:
 
 *Material de apoio*
 - 🖼️ [Slide](https://canva.link/jf57wtxqpzjhnv0)
+- 🔗 [Observabilidade com LangSmith](https://docs.langchain.com/langsmith/observability)
 
 *Referências*
 - *Huyen, Cap. 10 (p. 465–492)*
